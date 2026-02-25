@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imran | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                Imran.
+            </a>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 text-center md:text-left">
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 text-slate-900">
+                    Software <span class="text-blue-600 text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">Engineer</span> & Web Developer
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed max-w-xl">
+                    I specialize in building robust web applications and solving complex problems using clean, efficient code. Let's turn your ideas into reality.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="border border-slate-300 px-8 py-3 rounded-lg font-semibold hover:bg-slate-100 transition">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <div class="absolute inset-0 bg-blue-600 rounded-2xl rotate-6 opacity-10"></div>
+                    <div class="relative w-full h-full bg-gradient-to-br from-blue-100 to-indigo-100 rounded-2xl flex items-center justify-center border-2 border-white shadow-xl overflow-hidden">
+                        <img src="images/image.jpg" alt="Imran" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">My Tech Stack</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-6 py-3 bg-slate-50 border border-slate-100 rounded-xl font-medium shadow-sm hover:border-blue-200 transition">HTML5 & CSS3</span>
+                <span class="px-6 py-3 bg-slate-50 border border-slate-100 rounded-xl font-medium shadow-sm hover:border-blue-200 transition">Tailwind CSS</span>
+                <span class="px-6 py-3 bg-slate-50 border border-slate-100 rounded-xl font-medium shadow-sm hover:border-blue-200 transition">JavaScript (ES6+)</span>
+                <span class="px-6 py-3 bg-slate-50 border border-slate-100 rounded-xl font-medium shadow-sm hover:border-blue-200 transition">Python</span>
+                <span class="px-6 py-3 bg-slate-50 border border-slate-100 rounded-xl font-medium shadow-sm hover:border-blue-200 transition">React</span>
+                <span class="px-6 py-3 bg-slate-50 border border-slate-100 rounded-xl font-medium shadow-sm hover:border-blue-200 transition">JS</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold">Featured Work</h2>
+            <p class="text-slate-600">A selection of my recent projects.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="h-48 bg-red-50 flex items-center justify-center group-hover:bg-red-100 transition-colors">
+                    <span class="text-red-500 font-bold">YouTube Clone</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">YouTube Clone</h3>
+                    <p class="text-slate-600 text-sm mb-4">A fully responsive video streaming interface with search functionality and category filtering.</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs font-semibold px-2 py-1 bg-red-50 text-red-600 rounded">React</span>
+                        <span class="text-xs font-semibold px-2 py-1 bg-red-50 text-red-600 rounded">RapidAPI</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="h-48 bg-blue-50 flex items-center justify-center group-hover:bg-blue-100 transition-colors">
+                    <span class="text-blue-500 font-bold">News App</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">News App React</h3>
+                    <p class="text-slate-600 text-sm mb-4">A utility tool for text manipulation (Case conversion, word count, extra space remover) with Dark Mode.</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs font-semibold px-2 py-1 bg-blue-50 text-blue-600 rounded">React JS</span>
+                        <span class="text-xs font-semibold px-2 py-1 bg-blue-50 text-blue-600 rounded">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+             <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="h-48 bg-blue-50 flex items-center justify-center group-hover:bg-blue-100 transition-colors">
+                    <span class="text-blue-500 font-bold">News App</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">News App React</h3>
+                    <p class="text-slate-600 text-sm mb-4">A utility tool for text manipulation (Case conversion, word count, extra space remover) with Dark Mode.</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs font-semibold px-2 py-1 bg-blue-50 text-blue-600 rounded">React JS</span>
+                        <span class="text-xs font-semibold px-2 py-1 bg-blue-50 text-blue-600 rounded">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="h-48 bg-indigo-50 flex items-center justify-center group-hover:bg-indigo-100 transition-colors">
+                    <span class="text-indigo-500 font-bold">E-Commerce</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Modern E-Commerce</h3>
+                    <p class="text-slate-600 text-sm mb-4">A high-performance online store featuring a dynamic cart system and database integration.</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs font-semibold px-2 py-1 bg-indigo-50 text-indigo-600 rounded">Html css</span>
+                        <span class="text-xs font-semibold px-2 py-1 bg-indigo-50 text-indigo-600 rounded">JS</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6">Let's build something together</h2>
+            <p class="text-slate-400 mb-10">Currently available for freelance work and full-time opportunities.</p>
+            
+            <form class="grid grid-cols-1 gap-4 max-w-lg mx-auto">
+                <input type="text" placeholder="Your Name" class="bg-slate-800 border-none rounded-lg p-4 focus:ring-2 focus:ring-blue-500 outline-none placeholder:text-slate-500">
+                <input type="email" placeholder="Email Address" class="bg-slate-800 border-none rounded-lg p-4 focus:ring-2 focus:ring-blue-500 outline-none placeholder:text-slate-500">
+                <textarea rows="4" placeholder="Your Message" class="bg-slate-800 border-none rounded-lg p-4 focus:ring-2 focus:ring-blue-500 outline-none placeholder:text-slate-500"></textarea>
+                <button type="submit" class="bg-blue-600 py-4 rounded-lg font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-900/20">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 text-sm border-t border-slate-100">
+        <p>&copy; 2026 Imran. Built with HTML5 & Tailwind CSS.</p>
+    </footer>
+
+</body>
+</html>
